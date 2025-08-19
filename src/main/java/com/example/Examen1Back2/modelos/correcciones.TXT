@@ -1,0 +1,27 @@
+Curso.java
+Tiene varios errores:
+-Hay un @Ge, cuando deberia de ir un @GeneratedValue
+-@JoinColumn, en esta parte iba sin ;
+-En docente faltaba el atributo private
+----------------------------------------------------------------------
+Docente.java
+-Habia un @Entit, cuando deberia de haber un @Entity
+Usuario.java
+-----------------------------------------------------------------------
+-Tocco crear Getters y setters
+-Toco configurar a application.properties
+-toco crear una conecxion con la base de datos y crearla,
+-Toco crear un repositorio
+-----------------------------------------------------------------------
+
+-Evita acentos y mezcla de idiomas.
+
+-Usa @JsonIgnore en relaciones cuando la API se vuelva más grande.
+
+-Usa ddl-auto=update solo en desarrollo.
+
+-Haz pruebas con datos usando CommandLineRunner.
+
+-Documenta con un buen README.md.
+
+-Haz commits pequeños y claros.
